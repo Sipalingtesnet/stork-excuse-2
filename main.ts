@@ -1,4 +1,4 @@
-// Entry writer for the funniest deadline excuse bounty.
+// Entry writer for the funniest-deadline-excuse bounty (make.fun).
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const excuse = "My cat sat on the printer and turned it into a scanner, so the report is trapped as an image.";
